@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS runner
+FROM alpine:3.25 AS runner
 
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
