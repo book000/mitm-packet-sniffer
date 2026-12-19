@@ -1,2 +1,2 @@
-mitmproxy==12.3.1
+mitmproxy==12.3.2
 aiomysql==0.3.2
